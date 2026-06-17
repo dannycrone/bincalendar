@@ -5,6 +5,8 @@ Custom Home Assistant integration for Telford & Wrekin bin collections.
 This repository contains:
 
 - `custom_components/bincalendar/` - the Home Assistant custom integration
+- `assets/bin-icons/` - reference copies of Telford & Wrekin bin icon images
+- `assets/guide-pages/` - reference images from the Telford & Wrekin collection guide
 
 ## Installation
 
@@ -26,3 +28,10 @@ The integration creates:
 - A next collection bins sensor.
 - Binary sensors for collection today and collection tomorrow.
 - Per-bin next and last collection date sensors.
+
+## Assets
+
+The files in `assets/` are included as reference material for dashboards,
+documentation, and future development. HACS installs the integration from
+`custom_components/bincalendar/`; it does not copy these assets into
+Home Assistant's `/config/www` directory.
