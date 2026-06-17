@@ -1,0 +1,6 @@
+_investigate/
+assets/
+home-assistant-artifacts.md
+source-logo.png
+__pycache__/
+*.py[cod]

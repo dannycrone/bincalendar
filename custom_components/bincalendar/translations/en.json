@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Find your property",
+        "description": "Enter the postcode to look up eligible properties.",
+        "data": {
+          "postcode": "Postcode"
+        }
+      },
+      "property": {
+        "title": "Select property",
+        "description": "Choose the property and how often Home Assistant should refresh the collection data.",
+        "data": {
+          "uprn": "Property",
+          "update_interval": "Refresh interval"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the council service.",
+      "invalid_postcode": "No properties were found for that postcode.",
+      "invalid_property": "Please select one of the returned properties."
+    },
+    "abort": {
+      "already_configured": "That property is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bin Calendar options",
+        "data": {
+          "update_interval": "Refresh interval"
+        }
+      }
+    }
+  }
+}
+
